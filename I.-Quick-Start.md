@@ -3,21 +3,21 @@
 To install and use slush-marklogic-spring-boot, you need a few things installed locally first:
 
 1. A [Java Development Kit (JDK) 1.7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (needed to compile a small amount of Java code in the Spring Boot app, as well as run the Spring Boot app)
-1. [Node 4.x+](https://nodejs.org/en/download/)
-1. [Slush](https://www.npmjs.com/package/slush)
+2. [Node 4.x+](https://nodejs.org/en/download/)
+3. [Slush](https://www.npmjs.com/package/slush)
 ```bash
 npm install -g slush
 ```
-1. [Bower](https://www.npmjs.com/package/bower)
+4. [Bower](https://www.npmjs.com/package/bower)
 ```bash
 npm install -g bower
 ```
-1. [Gulp](https://www.npmjs.com/package/gulp)
+5. [Gulp](https://www.npmjs.com/package/gulp)
 ```bash
 npm install -g gulp
 ```
-1. [Git](https://git-scm.com/downloads) (required by Bower)
-1. (Optional) [Gradle](http://gradle.org/gradle-download/). 
+6. [Git](https://git-scm.com/downloads) (required by Bower)
+7. (Optional) [Gradle](http://gradle.org/gradle-download/). 
     * There are some known issues between [gradle 3 and springboot](https://github.com/spring-gradle-plugins/dependency-management-plugin/issues/87). Alternatively, you can use the [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html) that's included in the generated project. Just run e.g. "./gradlew" instead of "./gradle".
 
 # Getting Started
