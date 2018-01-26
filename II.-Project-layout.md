@@ -23,11 +23,11 @@ my-app
 
 `java` will contain various spring-boot classes that focuses on proxy-ing transactions to the configured mlRest port. In particular `org.example.web.AppController`. All endpoints to be proxied would have to implement a method similar to the following:
 ```
-    @RequestMapping(value = "/v1/search", method = {RequestMethod.GET, RequestMethod.POST})
-    @ResponseBody
-    public void proxySearch(HttpServletRequest httpRequest, HttpServletResponse httpResponse) {
-        httpProxy.proxy(httpRequest, httpResponse, "Content-length", "Content-type");
-    }
+@RequestMapping(value = "/v1/search", method = {RequestMethod.GET, RequestMethod.POST})
+@ResponseBody
+public void proxySearch(HttpServletRequest httpRequest, HttpServletResponse httpResponse) {
+    httpProxy.proxy(httpRequest, httpResponse, "Content-length", "Content-type");
+}
 ```
 > Make sure that none of the paths conflict with your webapp resources
 
